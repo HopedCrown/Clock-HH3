@@ -23,3 +23,6 @@ Open the Makefile and adjust this line to what you want:
 ```Makefile
 APP_ELF := $(OUTDIR)/<your_file_name>.elf
 ```
+
+
+Contrary to the name, JustUI-gh is actually a github repo containing gint...

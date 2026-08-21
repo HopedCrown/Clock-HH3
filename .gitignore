@@ -2,4 +2,5 @@ dist/
 obj/
 .cache/
 .deps/
+JustUI-gh/
 compile_commands.json
